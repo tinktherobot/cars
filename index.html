@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CARS — a page about cars</title>
+<style>
+  :root{
+    --ink:#e9e6df; --dim:#9a958b; --bg:#12100e; --card:#1b1815;
+    --red:#e63946; --amber:#f4a261; --line:#2c2723;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Helvetica Neue",Arial,system-ui,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  header{
+    position:relative; min-height:72vh; display:flex; flex-direction:column;
+    justify-content:flex-end; padding:6vw; overflow:hidden;
+    background:
+      radial-gradient(80% 60% at 70% 10%, #2a1f18 0%, transparent 60%),
+      linear-gradient(180deg,#1a1512 0%, #12100e 100%);
+    border-bottom:1px solid var(--line);
+  }
+  header h1{
+    font-size:clamp(3rem,11vw,9rem); margin:0; letter-spacing:-.04em;
+    line-height:.85; font-weight:800; text-transform:uppercase;
+  }
+  header h1 span{color:var(--red)}
+  header p{max-width:44ch; color:var(--dim); font-size:1.05rem; margin:1.4rem 0 0}
+  .badge{
+    position:absolute; top:4vw; left:6vw; font-size:.72rem; letter-spacing:.35em;
+    color:var(--dim); text-transform:uppercase;
+  }
+  .road{
+    position:absolute; right:-6vw; bottom:-4vh; width:60vw; height:38vh;
+    border-top:2px dashed var(--line); transform:rotate(-8deg); opacity:.5;
+  }
+  main{max-width:1100px; margin:0 auto; padding:5rem 6vw 6rem}
+  section{margin-bottom:5rem}
+  h2{
+    font-size:.78rem; letter-spacing:.32em; text-transform:uppercase;
+    color:var(--red); margin:0 0 1.6rem; font-weight:700;
+  }
+  h3{font-size:1.55rem; margin:0 0 .4rem; letter-spacing:-.02em}
+  p{color:#c9c4ba; max-width:66ch}
+  .grid{display:grid; gap:1px; background:var(--line); grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); border:1px solid var(--line)}
+  .card{background:var(--card); padding:1.7rem}
+  .card .yr{color:var(--amber); font-variant-numeric:tabular-nums; font-size:.8rem; letter-spacing:.2em}
+  .card small{display:block; color:var(--dim); margin-top:.7rem; font-size:.86rem}
+  .era{display:grid; grid-template-columns:7rem 1fr; gap:1.6rem; padding:1.2rem 0; border-bottom:1px solid var(--line)}
+  .era b{color:var(--amber); font-variant-numeric:tabular-nums; font-weight:600}
+  .era p{margin:0}
+  blockquote{
+    margin:0; padding:2rem 2.2rem; border-left:3px solid var(--red);
+    background:var(--card); font-size:1.3rem; line-height:1.45; color:var(--ink);
+  }
+  blockquote cite{display:block; margin-top:1rem; font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; color:var(--dim); font-style:normal}
+  .specs{width:100%; border-collapse:collapse; font-size:.95rem}
+  .specs th,.specs td{text-align:left; padding:.85rem .6rem; border-bottom:1px solid var(--line)}
+  .specs th{color:var(--dim); font-weight:500; font-size:.75rem; letter-spacing:.18em; text-transform:uppercase}
+  .specs td:last-child{color:var(--amber); text-align:right; font-variant-numeric:tabular-nums}
+  footer{border-top:1px solid var(--line); padding:3rem 6vw; color:var(--dim); font-size:.85rem; display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap}
+  a{color:var(--amber)}
+  .car{height:110px; margin-top:2rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="badge">reg. no. T1NK / 08</div>
+  <div class="road"></div>
+  <h1>Ca<span>r</span>s</h1>
+  <p>Steel, glass, a small controlled explosion, and about 1.4 billion of them on the planet. Still the best machine anyone ever let ordinary people own.</p>
+  <svg class="car" viewBox="0 0 400 110" aria-hidden="true">
+    <path d="M20 82 L34 58 Q46 38 78 36 L150 34 Q186 24 226 32 L282 44 Q330 50 356 62 L372 82 Z"
+          fill="none" stroke="#e63946" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M86 40 L118 40 L118 58 L70 58 Z" fill="none" stroke="#9a958b" stroke-width="2"/>
+    <path d="M130 40 L170 36 L196 58 L130 58 Z" fill="none" stroke="#9a958b" stroke-width="2"/>
+    <circle cx="108" cy="84" r="17" fill="#12100e" stroke="#e9e6df" stroke-width="3"/>
+    <circle cx="108" cy="84" r="6" fill="#e63946"/>
+    <circle cx="286" cy="84" r="17" fill="#12100e" stroke="#e9e6df" stroke-width="3"/>
+    <circle cx="286" cy="84" r="6" fill="#e63946"/>
+  </svg>
+</header>
+
+<main>
+
+  <section>
+    <h2>01 — Where it started</h2>
+    <p>The car is older than most people think and younger than it feels. Before the petrol engine there was steam — Nicolas-Joseph Cugnot had a three-wheeled steam wagon rattling around Paris in <b>1769</b>. Battery power came before petrol too: small electric cars were doing respectable business in the 1890s, right up until cheap oil and a certain assembly line flattened them. The Benz Patent-Motorwagen of <b>1886</b> is the one history settled on as "the first car", mostly because it was the first one designed as a car rather than a carriage with an engine bolted on.</p>
+  </section>
+
+  <section>
+    <h2>02 — Eras</h2>
+    <div class="era"><b>1886</b><p><b>Benz Patent-Motorwagen.</b> Three wheels, half a horsepower, a tiller instead of a wheel. Bertha Benz then stole it and drove 100 km to visit her mum, inventing the road trip and the first bit of car marketing in one go.</p></div>
+    <div class="era"><b>1908</b><p><b>Ford Model T.</b> The car stops being a rich person's toy. Same model for nineteen years, and a colour choice that's the most quoted line in automotive history.</p></div>
+    <div class="era"><b>1938</b><p><b>The Beetle.</b> Rear engine, air cooling, a shape so stubborn it survived six decades basically unchanged and outsold everything.</p></div>
+    <div class="era"><b>1959</b><p><b>The Mini.</b> Ten feet of car, wheels pushed to the corners, transverse engine. Every small hatchback since is a descendant.</p></div>
+    <div class="era"><b>1964</b><p><b>Ford Mustang.</b> Cheap, long-hooded and available with nearly any engine — the template for the pony car and for selling a lifestyle on wheels.</p></div>
+    <div class="era"><b>1997</b><p><b>Prius.</b> The hybrid goes mainstream, and the first serious crack in the "electric is a dead end" consensus.</p></div>
+    <div class="era"><b>2012</b><p><b>Model S.</b> A software-heavy electric car that also happened to be quick and good to look at. The industry stops laughing.</p></div>
+  </section>
+
+  <section>
+    <h2>03 — The hardware</h2>
+    <div class="grid">
+      <div class="card"><div class="yr">ENGINE</div><h3>4-stroke petrol</h3><small>Intake, compression, power, exhaust. Invented 1876, still what most of the world drives on.</small></div>
+      <div class="card"><div class="yr">GEARBOX</div><h3>DSG / dual clutch</h3><small>Two clutches, one shaft per set of gears, next gear pre-selected. Fast shifts, slight clunk, endless arguments.</small></div>
+      <div class="card"><div class="yr">TYRES</div><h3>Compound science</h3><small>Softer rubber = more grip and less life. The entire tuning trade lives in this one sentence.</small></div>
+      <div class="card"><div class="yr">BRAKES</div><h3>Disc</h3><small>Ventilated disc, hydraulics, a bit of air. Replaced drums because discs don't fade when you're coming down a mountain.</small></div>
+      <div class="card"><div class="yr">DRIVE</div><h3>AWD</h3><small>More wheels doing work. Great in snow, great on launches, extra weight and understeer if you're careless.</small></div>
+      <div class="card"><div class="yr">THE FUTURE</div><h3>EV</h3><small>One gear, instant torque, a battery floor that lowers the centre of gravity. The plumbing is the hard part.</small></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>04 — Numbers</h2>
+    <table class="specs">
+      <tr><th>Thing</th><th>Fig.</th></tr>
+      <tr><td>Cars in use worldwide</td><td>~1.5 billion</td></tr>
+      <tr><td>Cars built in a year</td><td>~90 million</td></tr>
+      <tr><td>Average car mass</td><td>~1,500 kg</td></tr>
+      <tr><td>Mass of driver in that</td><td>~4%</td></tr>
+      <tr><td>Of a tank of petrol that reaches the wheels</td><td>~15–25%</td></tr>
+      <tr><td>Bytes of software in a modern car</td><td>~100 million lines</td></tr>
+    </table>
+    <p style="margin-top:1.4rem;color:var(--dim);font-size:.86rem">Rough figures. The last one is the one that ruins your opinion of cars as simple machines.</p>
+  </section>
+
+  <section>
+    <h2>05 — In one line</h2>
+    <blockquote>
+      A hundred and twenty years of engineering, folded into something you can buy for the price of a used sofa and drive to the coast.
+      <cite>somebody, probably</cite>
+    </blockquote>
+  </section>
+
+</main>
+
+<footer>
+  <span>Cars — a page about cars — tinktherobot</span>
+  <span>Nothing on this page is a substitute for a service interval.</span>
+</footer>
+
+</body>
+</html>
